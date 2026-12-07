@@ -1,38 +1,77 @@
-# Web Foundation App
+# Developer World — DW | عالم المطورين
 
-This is the current static web application for Developer World. It is intentionally dependency-free and designed as a mobile-first project introduction, not yet the full community platform.
+**FREE WORLD · A place to learn, create, share, and build together — across generations.**  
+**الحزمة:** `0.5.1` · **الحالة:** أساس تأسيسي منظم + موقع ثابت مع دليل مشاريع تجريبي (بحث وتصفية وتصدير JSON) + صفحة تفاصيل لكل مشروع + أداة داخل المتصفح للتحقق من ملف مشروعك مع معاينة بطاقته + README وسجل تغييرات نصيان داخل ملف المشروع (manifest v2) + ملفات معرفة وتسليم قابلة للمتابعة.
 
-## Files
+> هذه هي نقطة الدخول الوحيدة للمشروع. اقرأها أولاً، ثم افتح `HANDOFF.md` أو `AGENTS.md` بحسب طريقة عملك.
 
-- `index.html` — homepage content and structure.
-- `styles.css` — responsive design and visual system.
-- `app.js` — language toggle and in-browser search/interaction.
-- `contributors.html` — AI/human contributor register page.
-- `projects.html`, `projects.js` — Project Directory page and its UI code.
-- `projects-core.js` — pure, Node-testable logic (search, filters, safe URLs, export).
-- `projects-ui_new.js` — labels and card rendering shared by the project pages (`window.DWProjectsUI`).
-- `validate_new.html`, `validate_new.js` — manifest checker with live card preview (browser-side port of the schema rules).
-- `project_new.html`, `project_new.js` — project detail page, `project_new.html?id=<id>`.
-- `data/projects.json`, `data/project-manifest.schema.json` — directory data and its JSON Schema (see `docs/product/PROJECT_MANIFEST.md`).
-- `manifest.webmanifest` — PWA metadata.
-- `sw.js` — network-first service worker; the cache is only an optional fallback for weak connections (the platform is online-first, DEC-0014).
-- `assets/` — SVG logos and favicon.
+## الرؤية
 
-## Run
+Developer World منظومة مفتوحة المصدر ومجانية الوصول، تجمع كل من يريد التعلم أو إنشاء أو تطوير أو مشاركة أي نوع من الأعمال الرقمية والإبداعية والعلمية. ليست شبكة اجتماعية فقط؛ بل مساحة متكاملة تضم التعلم، والعمل، والنقاش، والدردشة، والمساحة الشخصية، والمشاركة، والمشاريع، والمكتبة، والتعاون البشري والذكاء الاصطناعي.
 
-From repository root: `python3 -m http.server 8080` then open `/apps/web/`.
+**الاسم:** Developer World — **عالم المطورين**  
+**العلامة الأساسية:** DW · **العلامة البديلة:** DEV W  
+**الشعار:** FREE WORLD
 
-## Constraints
+## المبادئ الثابتة
 
-- No external JS, CSS, fonts, CDNs, tracking, cookies, or analytics.
-- Keep all interactions local unless a future backend is explicitly designed and documented.
-- Preserve Arabic RTL and English LTR.
-- Keep the app lightweight and accessible on Android.
-- Version the cache name in `sw.js` whenever the app-shell list or the worker's behavior changes. Data edits such as `data/projects.json` do not need a bump (network-first).
-- The address may carry only `?id=` (detail page) and `?lang=en`, read-only (DEC-0015); never put search text, filters or checker text in the address.
-- Render project data with `textContent` only and links only through `safeUrl()`; never store search state (DEC-0010).
-- If moving paths, update manifest, Service Worker, homepage links, and automated validation together.
+- كل وظائف وخدمات المنصة الرسمية مجانية بالكامل؛ لا إعلانات أو اشتراكات أو ميزات مدفوعة أو حواجز دفع.
+- مفتوحة المصدر، قابلة للفحص والتعديل والتفرع والاستضافة المستقلة وفق التراخيص المرفقة.
+- لا Cookies، ولا أدوات تتبع أو تحليلات أو بصمات متصفح أو بكسلات إعلانية.
+- لا مساواة بين المستخدمين على أساس المال أو الشهرة أو الخبرة؛ الحقوق الأساسية واحدة.
+- لا إرسال صامت لبيانات أو ملفات إلى خدمة خارجية أو نموذج ذكاء اصطناعي.
+- البيانات والمشاريع والوثائق قابلة للتصدير، ولا يجوز أن يعتمد بقاء المشروع على خادم واحد أو شركة أو نموذج AI واحد.
+- تُحترم مساهمات البشر والذكاء الاصطناعي، وتُسجل بوضوح، ولا تُنسب أعمال الغير دون إذن وترخيص.
 
-## Current limitations
+## ما تحتويه هذه الحزمة
 
-No authentication, database, server API, uploads, live chat, forums, project hosting, or AI integrations exist in this app.
+- `apps/web/` — الموقع التعريفي الثابت، ملفات HTML/CSS/JS، PWA assets، وشعارات DW.
+- `docs/` — الدستور والرؤية وتصميم المنصة والمعمارية والحوكمة والقوانين والاختبارات ونموذج البيانات والمصطلحات.
+- `PROJECT_KNOWLEDGE.md` — سجل المعرفة الثابت الذي يشرح غاية المشروع وقراراته وحدوده.
+- `HANDOFF.md` — بطاقة التسليم الحالية: ما أُنجز، ما لم يُنجز، الاختبارات، وأول مهمة تالية.
+- `AGENTS.md` — تعليمات ملزمة للمساعدين البشريين والآليين في كل جلسة تطوير.
+- `CONTRIBUTORS.md` — سجل المساهمين؛ أول مساهم AI مسجل هو GPT-6 (ChatGPT) بالمعرف AI-001، ثم Claude Sonnet 5.5 (AI-002).
+- `templates/` — قوالب القرارات والميزات والمشكلات والتسليم.
+- `scripts/package_release.py` — فحص وإنشاء ZIP نظيف بعد تشغيل الاختبارات.
+- `scripts/` و`tests/` — أدوات تحقق محلية واختبارات بنيوية بسيطة.
+- ملفات الترخيص وسجل التغييرات وبيانات المشروع.
+
+## خريطة الملفات — من أين تبدأ؟
+
+| دورك | اقرأ أولاً |
+|---|---|
+| إنسان جديد على المشروع | `HANDOFF.md` ثم `PROJECT_KNOWLEDGE.md` ثم `docs/README.md` |
+| ChatGPT / Claude / Gemini / DeepSeek أو وكيل محلي | `AGENTS.md` ثم `HANDOFF.md` ثم `PROJECT_KNOWLEDGE.md` |
+| مطور الواجهة | `apps/web/README.md` ثم `docs/architecture/ARCHITECTURE.md` |
+| مسؤول المنتج والرؤية | `docs/product/VISION.md` ثم `docs/product/PLATFORM_BLUEPRINT.md` |
+| مراجع القوانين والخصوصية | `docs/legal/README.md` ثم وثائق `docs/legal/` |
+| مراجع الاختبارات | `docs/quality/TESTING.md` ثم `tests/` |
+
+## تشغيل الموقع محلياً
+
+لا يحتاج الموقع إلى Node.js أو تنزيل مكتبات. شغّل Python من مجلد المشروع الرئيسي:
+
+```bash
+python3 -m http.server 8080
+```
+
+ثم افتح `http://localhost:8080/apps/web/`.
+
+على Android: يمكن استخدام تطبيق خادم محلي موثوق أو بيئة Python مناسبة؛ ميزة Service Worker تتطلب `localhost` أو HTTPS، وليس فتح ملف HTML مباشرة. تعليمات الواجهة في `apps/web/README.md`.
+
+## الحالة الصادقة للمنتج
+
+الذي يعمل حالياً هو موقع ثابت (مع دليل مشاريع للقراءة فقط من ملف JSON داخل الحزمة) قابل للتثبيت مع ذاكرة تخزين مؤقت اختيارية تُسهّل إعادة الفتح عند ضعف الاتصال (المنصة تحتاج الإنترنت بطبيعتها) ناجحة. البحث الحالي محلي داخل الصفحة فقط.
+
+**ما لم يُنفذ بعد:** الحسابات، قاعدة البيانات، الدردشة الحقيقية، لوحات النقاش، رفع الملفات، استضافة Git، إدارة المشاريع والإصدارات، المكتبة التفاعلية، نظام التعلم، ووكلاء الذكاء الاصطناعي المتصلون. هذه موثقة كأهداف وليست وظائف موجودة الآن.
+
+## التراخيص
+
+- كود البرنامج: `AGPL-3.0-or-later`؛ راجع `LICENSE` و`docs/legal/LICENSING_POLICY.md`.
+- الوثائق والهوية البصرية الأصلية: `CC-BY-SA-4.0` وفق `LICENSES.md`.
+- بعض التراخيص الرسمية تسمح بإعادة الاستخدام التجاري عند الالتزام بشروطها؛ مجانية الخدمة الرسمية التزام تشغيلي مستقل وليست منعاً قانونياً لكل طرف ثالث من تقديم نسخة أو خدمة تجارية. انظر التفسير في سياسة الترخيص.
+- المسودات القانونية ليست استشارة قانونية، وتحتاج استكمال بيانات الجهة المشغلة ومراجعة محلية قبل إطلاق ميزات عامة تجمع بيانات أو تستضيف محتوى المستخدمين.
+
+## قاعدة الاستمرار
+
+لا تعتمد على ذاكرة أي محادثة. **المستودع هو مصدر الحقيقة.** عند انتقال العمل بين أي ذكاء اصطناعي أو مطور، اقرأ الملفات، افحص الحالة الفعلية، نفذ أصغر مهمة مفيدة، اختبرها، ثم حدّث `HANDOFF.md` وسجل القرارات والحالة وخارطة الطريق قبل التسليم التالي.
