@@ -1,0 +1,12 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="t d">
+<title id="t">DW — Developer World</title><desc id="d">An open circular mark framing the letters DW, representing an open world and shared creation.</desc>
+<defs>
+ <linearGradient id="ring" x1="18" y1="18" x2="142" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#76E6BE"/><stop offset=".55" stop-color="#80B9FF"/><stop offset="1" stop-color="#F2C879"/></linearGradient>
+ <linearGradient id="letters" x1="36" y1="50" x2="124" y2="115" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F6FC"/><stop offset="1" stop-color="#9DD9E9"/></linearGradient>
+</defs>
+<path d="M129 53A61 61 0 1 1 105 30" fill="none" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"/>
+<path d="M38 50h19c20 0 31 12 31 30S77 110 57 110H38V50Z" fill="none" stroke="url(#letters)" stroke-width="8" stroke-linejoin="round"/>
+<path d="m88 58 13 52 14-34 13 34 13-52" transform="translate(-9 0)" fill="none" stroke="#76E6BE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="52" r="5" fill="#F2C879"/><circle cx="31" cy="112" r="4" fill="#80B9FF"/>
+</svg>

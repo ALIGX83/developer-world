@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="تحقق من ملف manifest لمشروعك داخل المتصفح مع معاينة البطاقة — بلا رفع ملفات ولا حسابات ولا تتبع.">
+  <title>تحقق من مشروعك — Developer World | DW</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">تجاوز إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="Developer World home"><img src="./dw-logo.svg" alt="DW — Developer World — عالم المطورين" width="188" height="52"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a href="./projects.html" data-i18n="navProjects">دليل المشاريع</a>
+        <a href="./contributors.html" data-i18n="navContributors">المساهمون</a>
+      </nav>
+      <button class="language-button" id="language-toggle" type="button" aria-label="Switch language">EN <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="main" class="shell dir-page">
+    <p class="section-kicker" data-i18n="kicker">أدوات المبدعين · نسخة تجريبية</p>
+    <h1 class="dir-title" data-i18n="title">تحقق من مشروعك</h1>
+    <p class="dir-lead" data-i18n="lead">الصق ملف manifest مشروعك أو اختر ملفاً من جهازك، وسترى فوراً الأخطاء بالتحديد ومعاينة لبطاقة مشروعك. لا حاجة لبايثون ولا لأي خادم.</p>
+    <p class="dir-notice" data-i18n="privacy">كل شيء يجري داخل متصفحك: لا يُرفع شيء ولا يُخزَّن شيء، حتى لو أغلقت الصفحة يضيع النص.</p>
+
+    <div class="val-layout">
+      <section class="val-input" aria-labelledby="val-input-title">
+        <h2 id="val-input-title" class="val-h" data-i18n="inputTitle">ملف المشروع (manifest)</h2>
+        <label class="val-label" for="val-text" data-i18n="textLabel">نص JSON</label>
+        <textarea id="val-text" dir="ltr" rows="18" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="val-summary" placeholder='{ "schema": "dw-project-manifest/2", ... }'></textarea>
+        <div class="dir-actions val-actions">
+          <button class="dir-button dir-button-main" type="button" id="val-example" data-i18n="example">ابدأ بمثال جاهز</button>
+          <label class="dir-button val-file"><span data-i18n="importFile">استيراد ملف من جهازك</span><input id="val-file" class="val-file-input" type="file" accept=".json,application/json"></label>
+          <button class="dir-button" type="button" id="val-clear" data-i18n="clear">مسح</button>
+        </div>
+      </section>
+
+      <section class="val-output" aria-labelledby="val-output-title">
+        <h2 id="val-output-title" class="val-h" data-i18n="resultTitle">النتيجة</h2>
+        <p id="val-summary" class="val-summary" role="status" aria-live="polite"></p>
+        <ol id="val-errors" class="val-list val-list-error" hidden></ol>
+        <ul id="val-warnings" class="val-list val-list-warn" hidden></ul>
+        <div id="val-ok" hidden>
+          <p class="val-next" data-i18n="nextSteps">الخطوة التالية: نزّل الملف وأضفه إلى مصفوفة projects في apps/web/data/projects.json ثم أرسله كمساهمة (انظر دليل الصيغة).</p>
+          <div class="dir-actions">
+            <button class="dir-button dir-button-main" type="button" id="val-download" data-i18n="download">تنزيل manifest الصالح</button>
+          </div>
+          <h3 class="val-h val-h-small" data-i18n="previewTitle">معاينة بطاقة مشروعك</h3>
+          <div id="val-preview" class="val-preview"></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="dir-publish" aria-labelledby="val-help-title">
+      <h2 id="val-help-title" data-i18n="helpTitle">ما الذي يُفحص؟</h2>
+      <p data-i18n="helpText">كل قواعد المخطط الموثّق (الحقول المطلوبة، القيم المسموحة، التراخيص الحرة فقط، روابط https فقط) إضافةً إلى أن التاريخ حقيقي وأن الروابط آمنة للعرض. القواعد نفسها يفحصها سكربت المستودع، فما يمرّ هنا يمرّ هناك.</p>
+      <p class="dir-publish-links"><a class="text-link" href="./projects.html"><span data-i18n="backLink">العودة إلى دليل المشاريع</span><span aria-hidden="true">↗</span></a> <a class="text-link" href="../../docs/product/PROJECT_MANIFEST.md"><span data-i18n="guideLink">دليل صيغة المشروع</span><span aria-hidden="true">↗</span></a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Developer World</span><span>DW · DEV W · FREE WORLD</span><span data-i18n="footerOpen">مفتوح المصدر · بلا إعلانات · بلا تتبع</span></div>
+  </footer>
+  <script src="projects-core.js" defer></script>
+  <script src="projects-ui_new.js" defer></script>
+  <script src="validate_new.js" defer></script>
+</body>
+</html>

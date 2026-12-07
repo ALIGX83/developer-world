@@ -1,0 +1,276 @@
+{
+  "schema": "dw-project-directory/1",
+  "note": "Entries marked sample:true are placeholders that illustrate the format. Replace or remove them as real projects are added.",
+  "projects": [
+    {
+      "schema": "dw-project-manifest/2",
+      "id": "developer-world-web",
+      "title": {
+        "ar": "عالم المطورين — الموقع التأسيسي",
+        "en": "Developer World — foundation website"
+      },
+      "description": {
+        "ar": "الموقع الساكن الذي تقرأه الآن: واجهة عربية أولاً بلا تتبع ولا كوكيز ولا اعتماديات خارجية، وهو نواة المنصة.",
+        "en": "The static site you are reading: Arabic-first, with no tracking, no cookies and no external dependencies. It is the seed of the platform."
+      },
+      "fields": [
+        "software",
+        "design"
+      ],
+      "tags": [
+        "pwa",
+        "rtl",
+        "open-source",
+        "privacy"
+      ],
+      "status": "active",
+      "license": "AGPL-3.0-or-later",
+      "creators": [
+        {
+          "name": "Anonymous founder",
+          "type": "human"
+        },
+        {
+          "name": "GPT-6 (ChatGPT)",
+          "type": "ai"
+        },
+        {
+          "name": "Claude Sonnet 5.5",
+          "type": "ai"
+        }
+      ],
+      "version": "0.5.0",
+      "compatibility": [
+        "web",
+        "android"
+      ],
+      "links": [],
+      "readme": {
+        "ar": "Developer World منصة مجانية بلا إعلانات ولا تتبع ولا كوكيز، لكل مطور وحالم.\n\nما يعمل الآن: دليل مشاريع تجريبي، صفحة تفاصيل لكل مشروع، وأداة تحقق من ملف مشروعك داخل المتصفح.\n\nكيف تساهم: اقرأ AGENTS.md وHANDOFF.md ثم اختر مهمة من docs/handoff/NEXT_TASKS.md. المساهمة اختيارية وبلا شروط.",
+        "en": "Developer World is a free platform with no ads, no tracking and no cookies, for every developer and dreamer.\n\nWhat works now: a sample project directory, a detail page per project, and an in-browser checker for your project file.\n\nHow to contribute: read AGENTS.md and HANDOFF.md, then pick a task from docs/handoff/NEXT_TASKS.md. Contributing is optional and unconditional."
+      },
+      "changelog": {
+        "ar": "0.5.0: README وسجل التغييرات داخل ملف المشروع (manifest v2).\n0.4.3: أداة التحقق وصفحة تفاصيل المشروع.\n0.4.0: دليل المشاريع.",
+        "en": "0.5.0: README and changelog inside the project file (manifest v2).\n0.4.3: manifest checker and project detail page.\n0.4.0: project directory."
+      },
+      "updated": "2026-12-07"
+    },
+    {
+      "schema": "dw-project-manifest/1",
+      "id": "sample-pixel-garden",
+      "title": {
+        "ar": "عينة: حديقة البكسل",
+        "en": "Sample: Pixel Garden"
+      },
+      "description": {
+        "ar": "مثال توضيحي للعبة ثنائية الأبعاد هادئة عن زراعة حديقة صغيرة. ليس مشروعاً حقيقياً؛ يوضح شكل بطاقة اللعبة.",
+        "en": "An illustrative calm 2D gardening game. Not a real project; it only shows what a game card looks like."
+      },
+      "fields": [
+        "games",
+        "design"
+      ],
+      "tags": [
+        "2d",
+        "pixel-art",
+        "relaxing"
+      ],
+      "status": "idea",
+      "license": "MIT",
+      "creators": [
+        {
+          "name": "Example Studio",
+          "type": "group"
+        }
+      ],
+      "version": "0.1.0",
+      "compatibility": [
+        "web",
+        "android",
+        "windows"
+      ],
+      "links": [
+        {
+          "kind": "repository",
+          "url": "https://example.org/pixel-garden"
+        }
+      ],
+      "updated": "2026-12-01",
+      "sample": true
+    },
+    {
+      "schema": "dw-project-manifest/1",
+      "id": "sample-soundbox-lab",
+      "title": {
+        "ar": "عينة: مختبر صندوق الصوت",
+        "en": "Sample: SoundBox Lab"
+      },
+      "description": {
+        "ar": "مثال توضيحي لأداة ويب لتجربة المؤثرات الصوتية والمزج. ليس مشروعاً حقيقياً.",
+        "en": "An illustrative web tool for experimenting with sound effects and mixing. Not a real project."
+      },
+      "fields": [
+        "audio",
+        "software"
+      ],
+      "tags": [
+        "synth",
+        "sfx",
+        "tool"
+      ],
+      "status": "beta",
+      "license": "GPL-3.0-or-later",
+      "creators": [
+        {
+          "name": "example_dev",
+          "type": "human"
+        }
+      ],
+      "version": "0.5.2",
+      "compatibility": [
+        "web"
+      ],
+      "links": [
+        {
+          "kind": "website",
+          "url": "https://example.org/soundbox"
+        },
+        {
+          "kind": "docs",
+          "url": "https://example.org/soundbox/docs"
+        }
+      ],
+      "updated": "2026-11-20",
+      "sample": true
+    },
+    {
+      "schema": "dw-project-manifest/1",
+      "id": "sample-fluid-playground",
+      "title": {
+        "ar": "عينة: ملعب السوائل",
+        "en": "Sample: Fluid Playground"
+      },
+      "description": {
+        "ar": "مثال توضيحي لمحاكاة سوائل تفاعلية للتعلم والتجريب. ليس مشروعاً حقيقياً.",
+        "en": "An illustrative interactive fluid simulation for learning and experimenting. Not a real project."
+      },
+      "fields": [
+        "physics",
+        "programming"
+      ],
+      "tags": [
+        "simulation",
+        "education",
+        "webgl"
+      ],
+      "status": "active",
+      "license": "Apache-2.0",
+      "creators": [
+        {
+          "name": "Example Collective",
+          "type": "group"
+        }
+      ],
+      "version": "1.2.0",
+      "compatibility": [
+        "web",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "links": [
+        {
+          "kind": "repository",
+          "url": "https://example.org/fluid-playground"
+        },
+        {
+          "kind": "download",
+          "url": "https://example.org/fluid-playground/releases"
+        }
+      ],
+      "updated": "2026-10-05",
+      "sample": true
+    },
+    {
+      "schema": "dw-project-manifest/1",
+      "id": "sample-lowpoly-forest-kit",
+      "title": {
+        "ar": "عينة: حزمة الغابة منخفضة التفاصيل",
+        "en": "Sample: Low-poly Forest Kit"
+      },
+      "description": {
+        "ar": "مثال توضيحي لحزمة نماذج ثلاثية الأبعاد (أشجار وصخور وشجيرات) مرخّصة للاستخدام الحر. ليست مشروعاً حقيقياً.",
+        "en": "An illustrative pack of 3D models (trees, rocks, bushes) under a permissive license. Not a real project."
+      },
+      "fields": [
+        "modeling",
+        "games"
+      ],
+      "tags": [
+        "3d",
+        "assets",
+        "low-poly"
+      ],
+      "status": "stable",
+      "license": "CC0-1.0",
+      "creators": [
+        {
+          "name": "example_artist",
+          "type": "human"
+        }
+      ],
+      "version": "2.0.0",
+      "compatibility": [
+        "cross-platform"
+      ],
+      "links": [
+        {
+          "kind": "download",
+          "url": "https://example.org/forest-kit"
+        }
+      ],
+      "updated": "2026-09-14",
+      "sample": true
+    },
+    {
+      "schema": "dw-project-manifest/1",
+      "id": "sample-rust-by-building",
+      "title": {
+        "ar": "عينة: تعلّم Rust بالبناء",
+        "en": "Sample: Learn Rust by Building"
+      },
+      "description": {
+        "ar": "مثال توضيحي لمسار تعليمي قائم على المشاريع الصغيرة. ليس مشروعاً حقيقياً.",
+        "en": "An illustrative project-based learning path. Not a real project."
+      },
+      "fields": [
+        "programming"
+      ],
+      "tags": [
+        "learning",
+        "rust",
+        "beginners"
+      ],
+      "status": "paused",
+      "license": "CC-BY-SA-4.0",
+      "creators": [
+        {
+          "name": "Example Learners",
+          "type": "group"
+        }
+      ],
+      "version": "0.3.0",
+      "compatibility": [
+        "cross-platform"
+      ],
+      "links": [
+        {
+          "kind": "docs",
+          "url": "https://example.org/rust-by-building"
+        }
+      ],
+      "updated": "2026-08-30",
+      "sample": true
+    }
+  ]
+}

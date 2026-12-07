@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="تفاصيل مشروع في دليل Developer World — DW: الوصف والترخيص والمبدعون والروابط وطريقة المساهمة.">
+  <title>تفاصيل المشروع — Developer World | DW</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">تجاوز إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="Developer World home"><img src="./dw-logo.svg" alt="DW — Developer World — عالم المطورين" width="188" height="52"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a href="./projects.html" data-i18n="navProjects">دليل المشاريع</a>
+        <a href="./contributors.html" data-i18n="navContributors">المساهمون</a>
+      </nav>
+      <button class="language-button" id="language-toggle" type="button" aria-label="Switch language">EN <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="main" class="shell dir-page">
+    <p><a class="text-link" id="pd-back" href="./projects.html"><span aria-hidden="true">←</span> <span data-i18n="back">كل المشاريع</span></a></p>
+    <p class="dir-error" id="pd-error" role="alert" hidden></p>
+    <p class="search-empty" id="pd-loading" data-i18n="loading">جارٍ التحميل…</p>
+
+    <article id="pd-article" class="pd" hidden>
+      <div class="dir-card-head" id="pd-badges"></div>
+      <h1 class="dir-title" id="pd-title"></h1>
+      <p class="dir-lead" id="pd-desc"></p>
+      <ul class="dir-chips" id="pd-chips"></ul>
+
+      <div class="pd-grid">
+        <section class="pd-box" aria-labelledby="pd-info-title">
+          <h2 class="val-h" id="pd-info-title" data-i18n="infoTitle">المعلومات</h2>
+          <dl class="dir-meta" id="pd-meta"></dl>
+        </section>
+        <section class="pd-box" aria-labelledby="pd-links-title">
+          <h2 class="val-h" id="pd-links-title" data-i18n="linksTitle">الروابط</h2>
+          <div class="dir-links pd-links" id="pd-links"></div>
+          <p class="pd-note" data-i18n="linksNote">تُفتح الروابط في تبويب جديد وتخصّ أصحاب المشروع، لا Developer World.</p>
+        </section>
+      </div>
+
+      <section class="pd-box pd-wide" aria-labelledby="pd-contrib-title">
+        <h2 class="val-h" id="pd-contrib-title" data-i18n="contribTitle">كيف أساهم في هذا المشروع؟</h2>
+        <p id="pd-contrib"></p>
+        <p class="pd-note" id="pd-noreadme" data-i18n="readmeNote">لم يضف أصحاب هذا المشروع README أو سجل تغييرات داخل الدليل؛ استخدم رابط المستودع أو التوثيق أعلاه.</p>
+      </section>
+
+      <section class="pd-box pd-wide" id="pd-readme-box" aria-labelledby="pd-readme-title" hidden>
+        <h2 class="val-h" id="pd-readme-title" data-i18n="readmeTitle">README</h2>
+        <pre class="pd-text" id="pd-readme" tabindex="0"></pre>
+        <p class="pd-note" id="pd-readme-lang" hidden></p>
+      </section>
+
+      <section class="pd-box pd-wide" id="pd-changelog-box" aria-labelledby="pd-changelog-title" hidden>
+        <h2 class="val-h" id="pd-changelog-title" data-i18n="changelogTitle">سجل التغييرات</h2>
+        <pre class="pd-text" id="pd-changelog" tabindex="0"></pre>
+        <p class="pd-note" id="pd-changelog-lang" hidden></p>
+      </section>
+
+      <section class="pd-box pd-wide" aria-labelledby="pd-raw-title">
+        <h2 class="val-h" id="pd-raw-title" data-i18n="rawTitle">ملف المشروع (manifest)</h2>
+        <details>
+          <summary data-i18n="rawShow">عرض JSON الخام</summary>
+          <pre class="pd-raw" id="pd-raw" dir="ltr" tabindex="0"></pre>
+        </details>
+        <div class="dir-actions"><button class="dir-button dir-button-main" type="button" id="pd-download" data-i18n="download">تنزيل manifest</button></div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Developer World</span><span>DW · DEV W · FREE WORLD</span><span data-i18n="footerOpen">مفتوح المصدر · بلا إعلانات · بلا تتبع</span></div>
+  </footer>
+  <script src="projects-core.js" defer></script>
+  <script src="projects-ui_new.js" defer></script>
+  <script src="project_new.js" defer></script>
+</body>
+</html>

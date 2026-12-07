@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Developer World — DW",
+  "short_name": "DW",
+  "description": "FREE WORLD — عالم مجاني مفتوح المصدر للتعلم والإبداع والتطوير والتعاون.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1020",
+  "theme_color": "#0a1020",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

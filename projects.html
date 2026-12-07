@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="دليل مشاريع Developer World — DW: اكتشف المشاريع وابحث وصفّ داخل متصفحك وصدّر البيانات بصيغة JSON، بلا حسابات ولا تتبع.">
+  <title>دليل المشاريع — Developer World | DW</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">تجاوز إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="Developer World home"><img src="./dw-logo.svg" alt="DW — Developer World — عالم المطورين" width="188" height="52"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a href="./contributors.html" data-i18n="navContributors">المساهمون</a>
+      </nav>
+      <button class="language-button" id="language-toggle" type="button" aria-label="Switch language">EN <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="main" class="shell dir-page">
+    <p class="section-kicker" data-i18n="kicker">دليل المشاريع · نسخة تجريبية</p>
+    <h1 class="dir-title" data-i18n="title">اكتشف المشاريع</h1>
+    <p class="dir-lead" data-i18n="lead">كل البحث والتصفية يجري داخل متصفحك فقط؛ لا حسابات، ولا طلبات إلى أي خدمة خارجية، ولا تخزين لما تكتبه. بيانات المشاريع ملف JSON مفتوح يمكنك تنزيله.</p>
+    <p class="dir-notice" data-i18n="notice">البطاقات المعلّمة «عينة» أمثلة توضيحية لشكل البيانات وليست مشاريع حقيقية.</p>
+
+    <form class="dir-controls" id="dir-controls" role="search" onsubmit="return false">
+      <div class="dir-control dir-control-wide">
+        <label for="dir-search" data-i18n="searchLabel">بحث في المشاريع</label>
+        <input id="dir-search" type="search" autocomplete="off" spellcheck="false" placeholder="مثلاً: لعبة، صوت، Rust، CC0..." data-i18n-placeholder="searchPlaceholder">
+      </div>
+      <div class="dir-control">
+        <label for="dir-field" data-i18n="fieldLabel">المجال</label>
+        <select id="dir-field"></select>
+      </div>
+      <div class="dir-control">
+        <label for="dir-status" data-i18n="statusLabel">الحالة</label>
+        <select id="dir-status"></select>
+      </div>
+      <div class="dir-control">
+        <label for="dir-platform" data-i18n="platformLabel">المنصة</label>
+        <select id="dir-platform"></select>
+      </div>
+      <div class="dir-control dir-check">
+        <input id="dir-samples" type="checkbox" checked>
+        <label for="dir-samples" data-i18n="showSamples">إظهار العيّنات التوضيحية</label>
+      </div>
+    </form>
+
+    <div class="dir-bar">
+      <p class="dir-count" id="dir-count" role="status" aria-live="polite"></p>
+      <div class="dir-actions">
+        <button class="dir-button" type="button" id="dir-reset" data-i18n="reset">مسح التصفية</button>
+        <button class="dir-button dir-button-main" type="button" id="dir-export" data-i18n="exportShown">تصدير النتائج JSON</button>
+        <button class="dir-button" type="button" id="dir-export-all" data-i18n="exportAll">تصدير الكل JSON</button>
+      </div>
+    </div>
+
+    <p class="dir-error" id="dir-error" role="alert" hidden></p>
+    <div class="dir-grid" id="dir-grid" aria-busy="true"></div>
+    <p class="search-empty" id="dir-empty" hidden data-i18n="empty">لا توجد مشاريع مطابقة. جرّب كلمات أخرى أو امسح التصفية.</p>
+
+    <section class="dir-publish" aria-labelledby="dir-publish-title">
+      <h2 id="dir-publish-title" data-i18n="publishTitle">كيف أضيف مشروعي؟</h2>
+      <p data-i18n="publishText">اكتب ملف manifest بصيغة JSON وفق المخطط الموثّق، ثم أضفه إلى مصفوفة projects في apps/web/data/projects.json وأرسله كمساهمة. لا حاجة إلى حساب أو اسم حقيقي. التفاصيل في docs/product/PROJECT_MANIFEST.md.</p>
+      <p class="dir-publish-links"><a class="text-link" href="./validate_new.html"><span data-i18n="checkerLink">تحقق من manifest مشروعك الآن</span><span aria-hidden="true">↗</span></a> <a class="text-link" href="../../docs/product/PROJECT_MANIFEST.md"><span data-i18n="publishLink">دليل صيغة المشروع</span><span aria-hidden="true">↗</span></a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Developer World</span><span>DW · DEV W · FREE WORLD</span><span data-i18n="footerOpen">مفتوح المصدر · بلا إعلانات · بلا تتبع</span></div>
+  </footer>
+  <script src="projects-core.js" defer></script>
+  <script src="projects-ui_new.js" defer></script>
+  <script src="projects.js" defer></script>
+</body>
+</html>

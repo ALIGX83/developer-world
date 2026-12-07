@@ -1,0 +1,9 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 142" role="img" aria-labelledby="t d">
+<title id="t">DW — Developer World — FREE WORLD</title><desc id="d">Developer World bilingual wordmark and DW symbol.</desc>
+<defs><linearGradient id="ring" x1="12" y1="12" x2="140" y2="132" gradientUnits="userSpaceOnUse"><stop stop-color="#76E6BE"/><stop offset=".55" stop-color="#80B9FF"/><stop offset="1" stop-color="#F2C879"/></linearGradient></defs>
+<g transform="translate(2 0)"><path d="M129 53A61 61 0 1 1 105 30" fill="none" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"/><path d="M38 50h19c20 0 31 12 31 30S77 110 57 110H38V50Z" fill="none" stroke="#F3F6FC" stroke-width="8" stroke-linejoin="round"/><path d="m88 58 13 52 14-34 13 34 13-52" transform="translate(-9 0)" fill="none" stroke="#76E6BE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="52" r="5" fill="#F2C879"/></g>
+<text x="174" y="66" fill="#F3F6FC" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="47" font-weight="800" letter-spacing="1">Developer World</text>
+<text x="177" y="94" fill="#AAB6C8" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">عالم المطورين</text>
+<text x="177" y="124" fill="#76E6BE" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="5">FREE WORLD</text>
+</svg>
